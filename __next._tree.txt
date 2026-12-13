@@ -1,0 +1,4 @@
+:HL["/climb-app-web/_next/static/chunks/16h3pv3bdhs9w.css","style"]
+:HC["/",""]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"1MmXl187iBGB3kbkzwMyQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
