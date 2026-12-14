@@ -1,5 +1,5 @@
-:HL["/climb-app-web/_next/static/chunks/43bz6r5_0w18f.css","style"]
+:HL["/climb-app-web/_next/static/chunks/346re-3mareu0.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"legal","h":96,"c":"$Q2"}]]
-0:{"b":"7-_P7IPIXIRoV872rfiYN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"JLd_eHxW743iLghFl8uPg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
