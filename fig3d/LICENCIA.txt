@@ -1,0 +1,9 @@
+cuerpo.bin es una adaptación de BodyParts3D, (c) The Database Center for Life Science, versión 3.0,
+con licencia Creative Commons Atribución-CompartirIgual 2.1 Japón (CC BY-SA 2.1 JP):
+https://creativecommons.org/licenses/by-sa/2.1/jp/
+
+Cambios: piezas elegidas y simplificadas, cabeza, manos y pies de maniquí a partir de la piel, articulaciones y pesos
+añadidos, coordenadas en metros. Este archivo se comparte con la misma licencia. No incluye el código de la app.
+
+Cita: Mitsuhashi N. y otros (2009). BodyParts3D: 3D structure database for anatomical concepts.
+Nucleic Acids Research 37:D782-D785. https://doi.org/10.1093/nar/gkn613
