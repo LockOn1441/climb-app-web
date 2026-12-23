@@ -1,1 +1,0 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,29306,a=>{"use strict";var b=a.i(43476),c=a.i(22016);a.s(["default",0,function(){return(0,b.jsxs)("section",{children:[(0,b.jsx)("h2",{children:"Esta página no existe"}),(0,b.jsx)("p",{children:(0,b.jsx)(c.default,{href:"/hoy",children:"Volver a Hoy"})})]})}])}]);
