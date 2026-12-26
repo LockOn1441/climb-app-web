@@ -256,9 +256,9 @@ void main() {
   if (dot(N, V) < 0.) N = -N;
   float f = 1. - max(dot(N, V), 0.);
   #if FINISH == 1
-    o = c * .10 + c * pow(f, 1.6) * 1.5;
-    if (vAct > .01) o = c * (.55 + .5 * max(dot(N, L), 0.) + pow(f, 2.) * .9);
-    o *= .72 + .28 * step(.5, fract(gl_FragCoord.y / 6.));
+    float lit = max(dot(N, L), 0.);
+    o = c * (.15 + .20 * lit) + c * pow(f, 1.8) * 1.45;
+    if (vAct > .01) o = c * (.55 + .5 * lit + pow(f, 2.) * .9);
   #else
   #if FINISH == 0
     float near = 1. - smoothstep(5., 16., -vP.z), relief = -.5;
