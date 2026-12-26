@@ -1,4 +1,4 @@
-cuerpo.bin es una adaptación de la versión 3.0 de:
+cuerpo.bin y mano.bin son adaptaciones de la versión 3.0 de:
 BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International
 
 Licencia: Creative Commons Atribución 4.0 Internacional (CC BY 4.0)
@@ -6,7 +6,8 @@ https://creativecommons.org/licenses/by/4.0/
 Condiciones de la base de datos: https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
 
 Cambios: piezas elegidas y simplificadas, cabeza, manos y pies de maniquí a partir de la piel, articulaciones y pesos
-añadidos, coordenadas en metros. Este archivo se comparte con la misma licencia. No incluye el código de la app.
+añadidos, coordenadas en metros. En mano.bin, piezas de la mano y del antebrazo con más detalle;
+las poleas A2 y A4 y el tramo final de los extensores están añadidos a ojo. Estos archivos se comparten con la misma licencia. No incluyen el código de la app.
 
 Cita: Mitsuhashi N. y otros (2009). BodyParts3D: 3D structure database for anatomical concepts.
 Nucleic Acids Research 37:D782-D785. https://doi.org/10.1093/nar/gkn613
