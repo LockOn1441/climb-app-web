@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/climb-app-web/_next/static/chunks/1-wyzcvlot3eb.js"
+2:"/climb-app-web/_next/static/chunks/3k9prim_u7-69.js"
 3:"/climb-app-web/_next/static/chunks/3_z5qqxq72d_n.js"
 4:"/climb-app-web/_next/static/chunks/1nn735fb4-2sv.js"
-5:"/climb-app-web/_next/static/chunks/40nb197p6h1w4.js"
+5:"/climb-app-web/_next/static/chunks/0cve_6asc1r0p.js"
 6:"/climb-app-web/_next/static/chunks/3s9mk5-d14r4n.js"
 7:"/climb-app-web/_next/static/chunks/0mvj0zfgpxkw6.js"
 8:I[79886,["$2","$3","$4","$5","$6","$7"],"default"]
@@ -10,12 +10,12 @@
 a:I[37457,["$2","$3","$4","$5","$6","$7"],"default"]
 b:"/climb-app-web/_next/static/chunks/02_y737wk3un4.js"
 c:I[29306,["$2","$3","$4","$5","$6","$7","$b"],"default"]
-10:"/climb-app-web/_next/static/chunks/0_k_ji9onoyf6.js"
-11:"/climb-app-web/_next/static/chunks/3440m3qn_t278.js"
+10:"/climb-app-web/_next/static/chunks/1bab8h0v28d6k.js"
+11:"/climb-app-web/_next/static/chunks/2xoyjkfekl-dn.js"
 12:"/climb-app-web/_next/static/chunks/2b30yvkvx9_bs.js"
-13:"/climb-app-web/_next/static/chunks/3cfg59_9qfw0m.js"
+13:"/climb-app-web/_next/static/chunks/0i024q9nrqzsn.js"
 14:"/climb-app-web/_next/static/chunks/1zo119j-_78kx.js"
-15:"/climb-app-web/_next/static/chunks/0i024q9nrqzsn.js"
+15:"/climb-app-web/_next/static/chunks/3cfg59_9qfw0m.js"
 16:I[16802,["$2","$3","$4","$5","$6","$7","$10","$11","$12","$13","$14","$15"],"default"]
 17:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
 18:"$Sreact.suspense"
@@ -24,12 +24,12 @@ c:I[29306,["$2","$3","$4","$5","$6","$7","$b"],"default"]
 1d:"MetadataBoundary"
 1e:I[97367,["$2","$3","$4","$5","$6","$7"],"$1d"]
 20:I[68027,["$2","$3","$4","$5","$6","$7"],"default",1]
-:HL["/climb-app-web/_next/static/chunks/16y6qr8vgt6n0.css","style"]
+:HL["/climb-app-web/_next/static/chunks/2wrqi_d1l3tg3.css","style"]
 :HC["/",""]
 e:X
-f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/climb-app-web/_next/static/chunks/0_k_ji9onoyf6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/climb-app-web/_next/static/chunks/3440m3qn_t278.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/climb-app-web/_next/static/chunks/2b30yvkvx9_bs.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/climb-app-web/_next/static/chunks/3cfg59_9qfw0m.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/climb-app-web/_next/static/chunks/1zo119j-_78kx.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/climb-app-web/_next/static/chunks/0i024q9nrqzsn.js","async":true,"nonce":"$undefined"}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":false,"v":null}}]]
+f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L16",null,{}],[["$","script","script-0",{"src":"/climb-app-web/_next/static/chunks/1bab8h0v28d6k.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/climb-app-web/_next/static/chunks/2xoyjkfekl-dn.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/climb-app-web/_next/static/chunks/2b30yvkvx9_bs.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/climb-app-web/_next/static/chunks/0i024q9nrqzsn.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/climb-app-web/_next/static/chunks/1zo119j-_78kx.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/climb-app-web/_next/static/chunks/3cfg59_9qfw0m.js","async":true,"nonce":"$undefined"}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":false,"v":null}}]]
 d:[["children",{"s":"sesion","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Qf"}]]
-0:{"P":null,"c":["","sesion",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/climb-app-web/_next/static/chunks/16y6qr8vgt6n0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/climb-app-web/_next/static/chunks/1-wyzcvlot3eb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/climb-app-web/_next/static/chunks/3_z5qqxq72d_n.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/climb-app-web/_next/static/chunks/1nn735fb4-2sv.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/climb-app-web/_next/static/chunks/40nb197p6h1w4.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/climb-app-web/_next/static/chunks/3s9mk5-d14r4n.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/climb-app-web/_next/static/chunks/0mvj0zfgpxkw6.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es","children":["$","body",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lc",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[["$","link","0",{"rel":"stylesheet","href":"/climb-app-web/_next/static/chunks/16y6qr8vgt6n0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"7Ba7IL3Y0wwhKs0sk7gGG"}
+0:{"P":null,"c":["","sesion",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/climb-app-web/_next/static/chunks/2wrqi_d1l3tg3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/climb-app-web/_next/static/chunks/3k9prim_u7-69.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/climb-app-web/_next/static/chunks/3_z5qqxq72d_n.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/climb-app-web/_next/static/chunks/1nn735fb4-2sv.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/climb-app-web/_next/static/chunks/0cve_6asc1r0p.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/climb-app-web/_next/static/chunks/3s9mk5-d14r4n.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/climb-app-web/_next/static/chunks/0mvj0zfgpxkw6.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es","children":["$","body",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lc",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[["$","link","0",{"rel":"stylesheet","href":"/climb-app-web/_next/static/chunks/2wrqi_d1l3tg3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"E2I4c3xrF4-eY2Gz1IHsw"}
 e:C
 1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#23292d"}]]
 21:I[27201,["$2","$3","$4","$5","$6","$7"],"IconMark"]
