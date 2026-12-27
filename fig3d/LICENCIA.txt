@@ -9,5 +9,7 @@ Cambios: piezas elegidas y simplificadas, cabeza, manos y pies de maniquí a par
 añadidos, coordenadas en metros. En mano.bin, piezas de la mano y del antebrazo con más detalle;
 las poleas A2 y A4 y el tramo final de los extensores están añadidos a ojo. Estos archivos se comparten con la misma licencia. No incluyen el código de la app.
 
+cabeza.bin (la cabeza lisa) es de diseño propio y no sale de BodyParts3D.
+
 Cita: Mitsuhashi N. y otros (2009). BodyParts3D: 3D structure database for anatomical concepts.
 Nucleic Acids Research 37:D782-D785. https://doi.org/10.1093/nar/gkn613
