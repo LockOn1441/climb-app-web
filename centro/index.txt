@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/climb-app-web/_next/static/chunks/3734m4agz8mh6.js"
+3:"/climb-app-web/_next/static/chunks/3s9mk5-d14r4n.js"
+4:"/climb-app-web/_next/static/chunks/2todfh3qgcirv.js"
+5:"/climb-app-web/_next/static/chunks/2bd-027drzis6.js"
+6:"/climb-app-web/_next/static/chunks/3t_2n54ioz30k.js"
+7:"/climb-app-web/_next/static/chunks/3znl-3nuka8kq.js"
+8:"/climb-app-web/_next/static/chunks/0okol-p4_w97x.js"
+9:I[79886,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+a:I[39756,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+b:I[37457,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+c:"/climb-app-web/_next/static/chunks/02_y737wk3un4.js"
+d:I[29306,["$2","$3","$4","$5","$6","$7","$8","$c"],"default"]
+11:"/climb-app-web/_next/static/chunks/1qr5hgij2s3li.js"
+12:"/climb-app-web/_next/static/chunks/1zo119j-_78kx.js"
+13:I[80908,["$2","$3","$4","$5","$6","$7","$8","$11","$12"],"default"]
+14:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$17"]
+1a:"MetadataBoundary"
+1b:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$1a"]
+1d:I[68027,["$2","$3","$4","$5","$6","$7","$8"],"default",1]
+:HL["/climb-app-web/_next/static/chunks/2tsqflhzj2vkh.css","style"]
+:HC["/",""]
+f:X
+10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L13",null,{}],[["$","script","script-0",{"src":"/climb-app-web/_next/static/chunks/1qr5hgij2s3li.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/climb-app-web/_next/static/chunks/1zo119j-_78kx.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+e:[["children",{"s":"centro","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
+0:{"P":null,"c":["","centro",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/climb-app-web/_next/static/chunks/2tsqflhzj2vkh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/climb-app-web/_next/static/chunks/3734m4agz8mh6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/climb-app-web/_next/static/chunks/3s9mk5-d14r4n.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/climb-app-web/_next/static/chunks/2todfh3qgcirv.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/climb-app-web/_next/static/chunks/2bd-027drzis6.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/climb-app-web/_next/static/chunks/3t_2n54ioz30k.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/climb-app-web/_next/static/chunks/3znl-3nuka8kq.js","async":true,"nonce":"$undefined"}],["$","script","script-6",{"src":"/climb-app-web/_next/static/chunks/0okol-p4_w97x.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es","children":["$","body",null,{"children":["$","$L9",null,{"children":["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Ld",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1d",[["$","link","0",{"rel":"stylesheet","href":"/climb-app-web/_next/static/chunks/2tsqflhzj2vkh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"T4lJ5W_0dpAiWQUD9Rso8"}
+f:C
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#23292d"}]]
+1e:I[27201,["$2","$3","$4","$5","$6","$7","$8"],"IconMark"]
+16:null
+1c:[["$","meta","0",{"name":"description","content":"Entrenamiento de escalada con enfoque científico y práctico: un plan basado en estudios y libros de referencia, que se adapta a ti cada día."}],["$","link","1",{"rel":"manifest","href":"/climb-app-web/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","2",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","3",{"name":"apple-mobile-web-app-title","content":"Climb App"}],["$","meta","4",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","link","5",{"rel":"icon","href":"/climb-app-web/favicon.svg"}],["$","link","6",{"rel":"apple-touch-icon","href":"/climb-app-web/icons/icon-192.png"}],["$","$L1e","7",{}]]
